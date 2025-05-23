@@ -10,7 +10,7 @@ public class AllOperations {
 		WebDriver driver=new ChromeDriver();
 		Thread.sleep(2000);
 		driver.manage().window().maximize();
-		Thread.sleep(2000);
+		Thread.sleep(1000);
 		driver.get("https://www.facebook.com/");
 		Thread.sleep(2000);
 		driver.manage().window().setSize(new Dimension(400,600));
