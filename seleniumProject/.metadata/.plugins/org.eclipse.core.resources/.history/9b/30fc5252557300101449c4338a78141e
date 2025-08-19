@@ -1,0 +1,16 @@
+package test;
+
+import org.testng.annotations.Test;
+
+import com.Reckon.GenericLibrary.BaseClass;
+
+public class test extends BaseClass  {
+
+	@Test
+	public void getCustomer() {
+		
+	}
+	
+	
+
+}

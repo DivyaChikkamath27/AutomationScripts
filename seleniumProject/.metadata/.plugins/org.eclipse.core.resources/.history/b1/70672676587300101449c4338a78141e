@@ -1,0 +1,12 @@
+package com.Reckon.GenericLibrary;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class FileUtility {
+	
+	public void readDataFromPropertyFile() throws FileNotFoundException {
+		
+		FileInputStream fis =new FileInputStream(IPathConstant.filepath);
+	}
+}

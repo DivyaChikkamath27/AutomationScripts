@@ -1,0 +1,39 @@
+package ObjectRepository;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import com.Reckon.GenericLibrary.SeleniumUtilities;
+
+public class ReckonHomePage {
+
+	@FindBy(xpath = "//img[@src='themes/softed/images/user.PNG']")
+	private WebElement profileicon;
+	
+	@FindBy(linkText = "Sign Out")
+	private WebElement signout;
+	
+
+	//	Initialization
+	public ReckonHomePage(WebDriver driver) {
+		PageFactory.initElements(driver,this);
+	}
+	
+	public WebElement getProfileicon() {
+		return profileicon;
+	}
+
+	public WebElement getSignout() {
+		return signout;
+	}
+
+	public void signout(WebDriver driver) {
+		SeleniumUtilities s =new SeleniumUtilities();
+		ReckonHomePage r = new ReckonHomePage(driver);
+		WebElement address = r.getProfileicon();
+		s.moveToElement(driver, address);
+		r.getSignout().click();
+	}
+}

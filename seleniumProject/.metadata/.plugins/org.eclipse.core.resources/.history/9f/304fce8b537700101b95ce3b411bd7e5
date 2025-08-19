@@ -1,0 +1,16 @@
+package Practice;
+
+import org.testng.annotations.Test;
+
+import com.Reckon.GenericLibrary.BaseClass;
+
+import ObjectRepository.ReckonHomePage;
+
+public class Demo extends BaseClass {
+
+	@Test
+public void practice() {
+		ReckonHomePage hp=new ReckonHomePage(driver);
+		hp.clickonLeads(driver);
+	}
+}

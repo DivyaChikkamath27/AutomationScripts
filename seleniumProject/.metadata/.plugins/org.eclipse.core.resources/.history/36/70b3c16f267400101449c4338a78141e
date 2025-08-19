@@ -1,0 +1,11 @@
+package Practice;
+
+import com.Reckon.GenericLibrary.BaseClass;
+
+public class Test extends BaseClass{
+	@Test
+	
+public void Practice() {
+	
+}
+}

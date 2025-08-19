@@ -1,0 +1,26 @@
+package Practice;
+
+import java.io.IOException;
+
+import org.apache.poi.EncryptedDocumentException;
+
+import com.Reckon.GenericLibrary.BaseClass;
+import com.Reckon.GenericLibrary.ExcelUtilities;
+
+import ObjectRepository.ReckonOrganizationPage;
+
+public class Test extends BaseClass{
+	
+	@org.testng.annotations.Test
+	public void practice() throws EncryptedDocumentException, IOException {
+		ExcelUtilities e=new  ExcelUtilities();
+		String name = e.readDataFromExcel("Organization", 1, 0);
+		String add = e.readDataFromExcel("Organization", 1, 1);
+		String city = e.readDataFromExcel("Organization", 1, 2);
+		String state = e.readDataFromExcel("Organization", 1, 3);
+		String country = e.readDataFromExcel("Organization", 1, 4);
+		ReckonOrganizationPage rp=new ReckonOrganizationPage(driver);
+		rp.createOrganization(name, driver, add, city, state, country);
+	}
+	
+}

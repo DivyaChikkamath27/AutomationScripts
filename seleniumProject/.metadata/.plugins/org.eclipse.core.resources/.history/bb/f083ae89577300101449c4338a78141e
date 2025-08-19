@@ -1,0 +1,7 @@
+package com.Reckon.GenericLibrary;
+
+import java.io.FileInputStream;
+
+public class FileUtility {
+FileInputStream fis =new FileInputStream(IPathConstant.filepath);
+}

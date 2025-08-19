@@ -1,0 +1,17 @@
+package com.Reckon.GenericLibrary;
+
+import java.time.Duration;
+
+import org.openqa.selenium.WebDriver;
+
+public class SeleniumUtilities {
+	//public static WebDriver driver; // wwithout extending to base class this is how we utilise the driver variable
+
+	public void maximizeBrowser(WebDriver driver) {
+		driver.manage().window().maximize();
+	}
+	
+	public void minimizeBrowser(WebDriver driver) {
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+	}
+}
